@@ -1,0 +1,11 @@
+data:
+  raw_path: "data/raw/project_history.csv"
+  processed_path: "data/processed/features.csv"
+
+model:
+  path: "models/feasibility_model.pkl"
+
+split:
+  train_start: 2021
+  train_end: 2023
+  test_year: 2024
